@@ -1,6 +1,5 @@
-import path from "path";
-import frontendRoot from "./frontendRoot.js";
+import { join } from "path";
 
-export default function srcRoot(root) {
-    return path.join(frontendRoot(root), "src")
+export default function srcRoot(output: string) {
+    return join(output, "src");
 }

@@ -1,17 +1,32 @@
 {
   "name": "forge",
   "version": "1.0.0",
-  "main": "src/index.ts",
+  "type": "module",
   "scripts": {
-    "start": "tsx src/cli.js"
+    "dev": "npx tsx lib/cli.js create my-app",
+    "build": "tsc",
+    "start": "tsx bin/forge.ts",
+    "app": "npm run dev --prefix my-app/frontend"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "bin": {
+    "forge": "bin/forge.js"
+  },
+  "dependencies": {
+    "@inquirer/core": "^11.2.1",
+    "inquirer": "^14.0.2"
+  },
   "devDependencies": {
     "@types/node": "^26.1.1",
     "tsx": "^4.23.0",
     "typescript": "^7.0.2"
-  }
+  },
+  "description": "Forge is a modular command-line interface (CLI) for scaffolding modern applications and generating boilerplate code.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
 }
