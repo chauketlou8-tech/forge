@@ -86,13 +86,13 @@ Forge is designed to support a wide range of modern development tools.
 Install Forge globally:
 
 ```bash
-npm install -g forge
+npm install -g forgex-kit
 ```
 
 Or install locally:
 
 ```bash
-npm install forge
+npm install forgex-kit
 ```
 
 For development:

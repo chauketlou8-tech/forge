@@ -1,12 +1,12 @@
 {
-  "name": "forge",
+  "name": "forgex-kit",
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "npx tsx lib/cli.js create my-app",
     "build": "tsc",
-    "start": "tsx bin/forge.ts",
-    "app": "npm run dev --prefix my-app/frontend"
+    "start": "tsx bin/forge.js",
+    "test": "jest"
   },
   "bin": {
     "forge": "bin/forge.js"
@@ -16,17 +16,26 @@
     "inquirer": "^14.0.2"
   },
   "devDependencies": {
+    "@types/jest": "^30.0.0",
     "@types/node": "^26.1.1",
+    "jest": "^30.4.2",
     "tsx": "^4.23.0",
     "typescript": "^7.0.2"
   },
   "description": "Forge is a modular command-line interface (CLI) for scaffolding modern applications and generating boilerplate code.",
-  "main": "index.js",
+  "main": "cli.js",
   "directories": {
-    "lib": "lib",
-    "test": "tests"
+    "lib": "lib"
   },
-  "keywords": [],
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "create"
+  ],
   "author": "",
-  "license": "ISC"
+  "license": "MIT"
 }
