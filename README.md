@@ -199,7 +199,6 @@ Forge aims to:
 # Technology Stack
 
 - Node.js
-- TypeScript
 - JavaScript
 - Inquirer
 - npm
