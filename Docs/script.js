@@ -1,17 +1,3 @@
-// Smooth scroll for anchor links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
-        }
-    });
-});
-
 // Navbar scroll effect
 let lastScroll = 0;
 const navbar = document.querySelector('.navbar');
@@ -26,42 +12,83 @@ window.addEventListener('scroll', () => {
     lastScroll = currentScroll;
 });
 
-// Active nav link highlighting
-const sections = document.querySelectorAll('section[id]');
-const navLinks = document.querySelectorAll('.nav-links a');
-
-window.addEventListener('scroll', () => {
-    let current = '';
-    sections.forEach(section => {
-        const sectionTop = section.offsetTop - 100;
-        if (window.pageYOffset >= sectionTop) {
-            current = section.getAttribute('id');
-        }
-    });
-
-    navLinks.forEach(link => {
-        link.classList.remove('active');
-        if (link.getAttribute('href') === `#${current}`) {
-            link.classList.add('active');
-        }
-    });
-});
-
 // Terminal command copy functionality
 document.querySelectorAll('.terminal').forEach(terminal => {
     terminal.addEventListener('click', () => {
-        const command = terminal.querySelector('.terminal-command:last-child');
-        if (command) {
-            navigator.clipboard.writeText(command.textContent.trim()).then(() => {
-                // Visual feedback
-                const originalText = command.textContent;
-                command.textContent = '✓ Copied!';
+        const commandEl = terminal.querySelector('.terminal-command');
+        if (commandEl) {
+            const text = commandEl.textContent.trim();
+            navigator.clipboard.writeText(text).then(() => {
+                const originalText = commandEl.textContent;
+                commandEl.textContent = '✓ Copied!';
+                commandEl.style.color = '#22c55e';
                 setTimeout(() => {
-                    command.textContent = originalText;
+                    commandEl.textContent = originalText;
+                    commandEl.style.color = '#e4e4e7';
                 }, 2000);
+            }).catch(() => {
+                // Fallback for older browsers
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
             });
         }
     });
 });
 
-console.log('Forge CLI Documentation loaded successfully!');
+// Hamburger menu
+(function() {
+    const hamburger = document.querySelector('.hamburger');
+    const mobileMenu = document.querySelector('.mobile-menu');
+
+    if (!hamburger || !mobileMenu) return;
+
+    hamburger.addEventListener('click', function() {
+        hamburger.classList.toggle('open');
+        mobileMenu.classList.toggle('open');
+        document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+    });
+
+    mobileMenu.querySelectorAll('a').forEach(function(link) {
+        link.addEventListener('click', function() {
+            hamburger.classList.remove('open');
+            mobileMenu.classList.remove('open');
+            document.body.style.overflow = '';
+        });
+    });
+
+    // Close mobile menu on Escape key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+            hamburger.classList.remove('open');
+            mobileMenu.classList.remove('open');
+            document.body.style.overflow = '';
+        }
+    });
+})();
+
+// Set active nav link based on current page
+(function() {
+    const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+    const navLinks = document.querySelectorAll('.nav-links a');
+    const mobileLinks = document.querySelectorAll('.mobile-menu a');
+
+    navLinks.forEach(link => {
+        const href = link.getAttribute('href');
+        if (href === currentPage) {
+            link.classList.add('active');
+        }
+    });
+
+    mobileLinks.forEach(link => {
+        const href = link.getAttribute('href');
+        if (href === currentPage) {
+            link.classList.add('active');
+        }
+    });
+})();
+
+console.log('Forge CLI v1.0.6 Documentation');
