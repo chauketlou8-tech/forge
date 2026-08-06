@@ -3,7 +3,7 @@
   "version": "1.0.5",
   "type": "module",
   "scripts": {
-    "dev": "npx tsx lib/cli.js --version",
+    "dev": "npx tsx lib/cli.js help",
     "build": "tsc",
     "start": "tsx bin/forge.js",
     "test": "jest",
