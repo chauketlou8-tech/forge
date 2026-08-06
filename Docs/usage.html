@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Usage - Forge CLI v1.0.4</title>
-    <meta name="description" content="Learn how to use Forge CLI to create and configure your projects." />
+    <title>Usage - Forge CLI v1.0.6</title>
+    <meta name="description" content="Learn how to use Forge CLI to create and configure your projects with interactive prompts." />
     <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -13,7 +13,7 @@
         <div class="nav-left">
             <div class="logo">F</div>
             <span class="logo-text">Forge</span>
-            <span class="badge">v1.0.4</span>
+            <span class="badge">v1.0.6</span>
         </div>
         <div class="nav-links">
             <a href="index.html">Home</a>
@@ -35,12 +35,14 @@
 <section class="section" style="padding-top: 100px;">
     <div class="section-container">
         <div class="section-header">
-            <h2 class="section-title">Usage</h2>
+            <h2 class="section-title">Usage Guide</h2>
             <p class="section-subtitle">Create a new project in seconds with interactive prompts.</p>
         </div>
+
         <div class="stack">
             <div>
-                <h3 style="color:#fff;font-size:20px;margin-bottom:12px;">Create a New Project</h3>
+                <h3 style="color:#fff;font-size:20px;margin-bottom:12px;">Creating a New Project</h3>
+                <p style="color:#71717a;margin-bottom:16px;">Run the create command with your desired project name:</p>
                 <div class="terminal">
                     <div class="terminal-header">
                         <span class="terminal-dot red"></span>
@@ -54,28 +56,95 @@
                         </div>
                     </div>
                 </div>
+                <p style="color:#71717a;font-size:14px;margin-top:8px;">If the folder already exists, Forge will warn you and exit to prevent overwriting.</p>
             </div>
+
             <div>
                 <h3 style="color:#fff;font-size:20px;margin-bottom:12px;">Interactive Prompts</h3>
-                <p style="color:#71717a;margin-bottom:16px;">Forge will guide you through selecting your preferred stack with clear prompts:</p>
-                <div class="prompts-grid">
+                <p style="color:#71717a;margin-bottom:16px;">Forge guides you through selecting your preferred stack with clear prompts. Press <code style="color:#a855f7;">Ctrl+C</code> at any time to cancel.</p>
+                <div class="prompts-grid" style="grid-template-columns: 1fr 1fr 1fr;">
                     <div>
                         <div class="prompt-label">Language</div>
-                        <div class="prompt-value">TypeScript / JavaScript</div>
+                        <div class="prompt-value">TypeScript</div>
+                        <div class="prompt-value" style="color:#71717a;">JavaScript</div>
                     </div>
                     <div>
                         <div class="prompt-label">Frontend</div>
-                        <div class="prompt-value">React / Vue / HTML</div>
+                        <div class="prompt-value">React</div>
+                        <div class="prompt-value" style="color:#71717a;">Vue</div>
+                        <div class="prompt-value" style="color:#71717a;">HTML</div>
                     </div>
                     <div>
                         <div class="prompt-label">Backend</div>
-                        <div class="prompt-value">Express / None</div>
+                        <div class="prompt-value">Express</div>
+                        <div class="prompt-value" style="color:#71717a;">None</div>
+                    </div>
+                    <div>
+                        <div class="prompt-label">Database</div>
+                        <div class="prompt-value">PostgreSQL</div>
+                        <div class="prompt-value" style="color:#71717a;">MySQL</div>
+                        <div class="prompt-value" style="color:#71717a;">SQLite</div>
+                        <div class="prompt-value" style="color:#71717a;">None</div>
+                    </div>
+                    <div>
+                        <div class="prompt-label">ORM</div>
+                        <div class="prompt-value">Prisma</div>
+                        <div class="prompt-value" style="color:#71717a;">None</div>
                     </div>
                     <div>
                         <div class="prompt-label">Styling</div>
-                        <div class="prompt-value">Tailwind CSS / CSS</div>
+                        <div class="prompt-value">Tailwind CSS</div>
+                        <div class="prompt-value" style="color:#71717a;">CSS</div>
                     </div>
                 </div>
+            </div>
+
+            <div>
+                <h3 style="color:#fff;font-size:20px;margin-bottom:12px;">What Gets Generated</h3>
+                <p style="color:#71717a;margin-bottom:16px;">Based on your selections, Forge scaffolds your project with everything needed:</p>
+                <div class="requirements">
+                    <ul>
+                        <li>Project folder with proper directory structure</li>
+                        <li><code style="color:#a855f7;">package.json</code> with dependencies and scripts</li>
+                        <li>Frontend setup (React/Vue/HTML) with Vite</li>
+                        <li>Backend setup (Express) with API routes (if selected)</li>
+                        <li>Database configuration with Prisma (if selected)</li>
+                        <li>TypeScript configuration with strict mode (if selected)</li>
+                        <li>Styling setup with Tailwind or CSS imports</li>
+                        <li>Git ignore file, README, and LICENSE</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div>
+                <h3 style="color:#fff;font-size:20px;margin-bottom:12px;">Starting Your Project</h3>
+                <p style="color:#71717a;margin-bottom:16px;">After scaffolding, navigate to your project and start the dev server:</p>
+                <div class="terminal">
+                    <div class="terminal-header">
+                        <span class="terminal-dot red"></span>
+                        <span class="terminal-dot yellow"></span>
+                        <span class="terminal-dot green"></span>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="terminal-line">
+                            <span class="terminal-prompt">$</span>
+                            <span class="terminal-command">cd my-app</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="terminal-prompt">$</span>
+                            <span class="terminal-command">npm install</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="terminal-prompt">$</span>
+                            <span class="terminal-command">npm run dev</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 style="color:#fff;font-size:20px;margin-bottom:12px;">Error Handling</h3>
+                <p style="color:#71717a;">If something goes wrong during scaffolding, Forge automatically cleans up by removing the partially created project folder. You can safely run <code style="color:#a855f7;">forge create</code> again after fixing the issue.</p>
             </div>
         </div>
     </div>
@@ -85,7 +154,7 @@
     <div class="footer-container">
         <div class="footer-left">
             <div class="footer-logo">F</div>
-            <span class="footer-text">Forge CLI v1.0.4</span>
+            <span class="footer-text">Forge CLI v1.0.6</span>
         </div>
         <div class="footer-links">
             <a href="https://github.com/chauketlou8-tech/forge">GitHub</a>

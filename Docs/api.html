@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>API Reference - Forge CLI v1.0.4</title>
-    <meta name="description" content="Complete CLI command reference for Forge CLI." />
+    <title>API Reference - Forge CLI v1.0.6</title>
+    <meta name="description" content="Complete CLI command reference for Forge CLI. All available commands, options, and interactive prompts." />
     <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -13,7 +13,7 @@
         <div class="nav-left">
             <div class="logo">F</div>
             <span class="logo-text">Forge</span>
-            <span class="badge">v1.0.4</span>
+            <span class="badge">v1.0.6</span>
         </div>
         <div class="nav-links">
             <a href="index.html">Home</a>
@@ -36,27 +36,110 @@
     <div class="section-container">
         <div class="section-header">
             <h2 class="section-title">CLI Commands</h2>
-            <p class="section-subtitle">All available commands in Forge CLI.</p>
+            <p class="section-subtitle">All available commands and options in Forge CLI v1.0.6.</p>
         </div>
+
         <div class="stack">
             <div class="api-item">
                 <div class="api-header">
                     <code class="api-command">forge create &lt;project-name&gt;</code>
                     <span class="badge">Primary</span>
                 </div>
-                <p class="api-description">Create a new project with interactive prompts for language, frontend, backend, and styling.</p>
+                <p class="api-description">Create a new project with interactive prompts for language, frontend, backend, database, ORM, and styling. The project is scaffolded with all necessary files and configurations. If the folder already exists, Forge exits with a warning. If an error occurs during scaffolding, the project folder is automatically cleaned up.</p>
             </div>
+
+            <div class="api-item">
+                <div class="api-header">
+                    <code class="api-command">forge version</code>
+                </div>
+                <p class="api-description">Display the current installed version of Forge CLI. Useful for verifying installation and checking for updates.</p>
+            </div>
+
+            <div class="api-item">
+                <div class="api-header">
+                    <code class="api-command">forge -v</code>
+                </div>
+                <p class="api-description">Short flag for displaying the version. Equivalent to <code style="color:#a855f7;">forge version</code>.</p>
+            </div>
+
             <div class="api-item">
                 <div class="api-header">
                     <code class="api-command">forge --version</code>
                 </div>
-                <p class="api-description">Display the current installed version of Forge CLI.</p>
+                <p class="api-description">Long flag for displaying the version. Equivalent to <code style="color:#a855f7;">forge version</code>.</p>
             </div>
+
+            <div class="api-item">
+                <div class="api-header">
+                    <code class="api-command">forge help</code>
+                </div>
+                <p class="api-description">Display help information showing all available commands with their descriptions and usage examples.</p>
+            </div>
+
             <div class="api-item">
                 <div class="api-header">
                     <code class="api-command">forge --help</code>
                 </div>
-                <p class="api-description">Display help information and list all available commands with descriptions.</p>
+                <p class="api-description">Long flag for displaying help. Equivalent to <code style="color:#a855f7;">forge help</code>.</p>
+            </div>
+        </div>
+
+        <div style="margin-top: 48px;">
+            <h3 style="color:#fff;font-size:20px;margin-bottom:16px;">Interactive Prompts Reference</h3>
+            <p style="color:#71717a;margin-bottom:16px;">When running <code style="color:#a855f7;">forge create</code>, you'll be guided through these options:</p>
+            <div class="prompts-grid" style="grid-template-columns: 1fr 1fr 1fr;">
+                <div>
+                    <div class="prompt-label">Language</div>
+                    <div class="prompt-value">TypeScript</div>
+                    <div class="prompt-value" style="color:#71717a;">JavaScript</div>
+                </div>
+                <div>
+                    <div class="prompt-label">Frontend</div>
+                    <div class="prompt-value">React</div>
+                    <div class="prompt-value" style="color:#71717a;">Vue</div>
+                    <div class="prompt-value" style="color:#71717a;">HTML</div>
+                </div>
+                <div>
+                    <div class="prompt-label">Backend</div>
+                    <div class="prompt-value">Express</div>
+                    <div class="prompt-value" style="color:#71717a;">None</div>
+                </div>
+                <div>
+                    <div class="prompt-label">Database</div>
+                    <div class="prompt-value">PostgreSQL</div>
+                    <div class="prompt-value" style="color:#71717a;">MySQL</div>
+                    <div class="prompt-value" style="color:#71717a;">SQLite</div>
+                    <div class="prompt-value" style="color:#71717a;">None</div>
+                </div>
+                <div>
+                    <div class="prompt-label">ORM</div>
+                    <div class="prompt-value">Prisma</div>
+                    <div class="prompt-value" style="color:#71717a;">None</div>
+                </div>
+                <div>
+                    <div class="prompt-label">Styling</div>
+                    <div class="prompt-value">Tailwind CSS</div>
+                    <div class="prompt-value" style="color:#71717a;">CSS</div>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 48px;">
+            <h3 style="color:#fff;font-size:20px;margin-bottom:16px;">Package Name</h3>
+            <p style="color:#71717a;margin-bottom:16px;">The Forge CLI package is published as <code style="color:#a855f7;">forgex-kit</code>. The binary is registered as <code style="color:#a855f7;">forge</code> and the npx command is <code style="color:#a855f7;">create-forge-app</code>.</p>
+            <div class="prompts-grid" style="grid-template-columns: 1fr 1fr 1fr;">
+                <div>
+                    <div class="prompt-label">npm Package</div>
+                    <div class="prompt-value">forgex-kit</div>
+                </div>
+                <div>
+                    <div class="prompt-label">Binary Name</div>
+                    <div class="prompt-value">forge</div>
+                </div>
+                <div>
+                    <div class="prompt-label">npx Command</div>
+                    <div class="prompt-value">create-forge-app</div>
+                </div>
             </div>
         </div>
     </div>
@@ -66,7 +149,7 @@
     <div class="footer-container">
         <div class="footer-left">
             <div class="footer-logo">F</div>
-            <span class="footer-text">Forge CLI v1.0.4</span>
+            <span class="footer-text">Forge CLI v1.0.6</span>
         </div>
         <div class="footer-links">
             <a href="https://github.com/chauketlou8-tech/forge">GitHub</a>

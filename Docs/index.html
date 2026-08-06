@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Forge CLI v1.0.4 - Documentation</title>
-    <meta name="description" content="Build production-ready applications with Forge CLI. A powerful scaffolding tool for modern web development." />
+    <title>Forge CLI v1.0.6 - Documentation</title>
+    <meta name="description" content="Forge CLI documentation. Learn how to scaffold production-ready applications with React, Vue, Express, and more." />
     <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -13,7 +13,7 @@
         <div class="nav-left">
             <div class="logo">F</div>
             <span class="logo-text">Forge</span>
-            <span class="badge">v1.0.4</span>
+            <span class="badge">v1.0.6</span>
         </div>
         <div class="nav-links">
             <a href="index.html" class="active">Home</a>
@@ -36,18 +36,18 @@
     <div class="hero-container">
         <div class="hero-badge">
             <span class="status-dot"></span>
-            <span>v1.0.4 · Stable</span>
+            <span>v1.0.6 · Stable</span>
         </div>
         <h1 class="hero-title">
-            Scaffold Apps with
-            <span class="gradient-text">Forge CLI</span>
+            Forge CLI
+            <span class="gradient-text">Documentation</span>
         </h1>
         <p class="hero-description">
-            A powerful scaffolding tool that generates production-ready applications with your preferred stack. React, Vue, Express, Tailwind — all configured and ready to go.
+            Scaffold production-ready applications in seconds. Choose your stack — React, Vue, Express, TypeScript, Tailwind — and start building immediately.
         </p>
         <div class="hero-buttons">
             <a href="installation.html" class="btn-primary btn-lg">Get Started</a>
-            <a href="https://github.com/chauketlou8-tech/forge" class="btn-secondary btn-lg">View on GitHub</a>
+            <a href="usage.html" class="btn-secondary btn-lg">View Usage</a>
         </div>
         <div class="hero-command">
             <span class="command-text">npx create-forge-app my-project</span>
@@ -56,11 +56,139 @@
     </div>
 </section>
 
+<section class="section">
+    <div class="section-container">
+        <div class="section-header">
+            <h2 class="section-title">Quick Navigation</h2>
+            <p class="section-subtitle">Everything you need to get started with Forge CLI.</p>
+        </div>
+        <div class="features-grid">
+            <a href="installation.html" style="text-decoration:none;">
+                <div class="feature-card">
+                    <div class="feature-icon">📥</div>
+                    <h3 class="feature-title">Installation</h3>
+                    <p class="feature-description">Install Forge CLI via npm or yarn. Requirements and setup instructions.</p>
+                </div>
+            </a>
+            <a href="usage.html" style="text-decoration:none;">
+                <div class="feature-card">
+                    <div class="feature-icon">📖</div>
+                    <h3 class="feature-title">Usage Guide</h3>
+                    <p class="feature-description">Learn how to create projects and use the interactive prompts.</p>
+                </div>
+            </a>
+            <a href="features.html" style="text-decoration:none;">
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3 class="feature-title">Features</h3>
+                    <p class="feature-description">Explore the full capabilities of Forge CLI and supported stacks.</p>
+                </div>
+            </a>
+            <a href="examples.html" style="text-decoration:none;">
+                <div class="feature-card">
+                    <div class="feature-icon">💡</div>
+                    <h3 class="feature-title">Examples</h3>
+                    <p class="feature-description">Common project setups and configuration combinations.</p>
+                </div>
+            </a>
+            <a href="api.html" style="text-decoration:none;">
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3 class="feature-title">API Reference</h3>
+                    <p class="feature-description">Complete CLI command reference with all available options.</p>
+                </div>
+            </a>
+            <a href="https://github.com/chauketlou8-tech/forge" style="text-decoration:none;">
+                <div class="feature-card">
+                    <div class="feature-icon">📦</div>
+                    <h3 class="feature-title">GitHub</h3>
+                    <p class="feature-description">Source code, issues, and contributing guidelines on GitHub.</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-container">
+        <div class="section-header">
+            <h2 class="section-title">Supported Stacks</h2>
+            <p class="section-subtitle">Mix and match to create your perfect setup.</p>
+        </div>
+        <div class="prompts-grid" style="grid-template-columns: 1fr 1fr 1fr;">
+            <div>
+                <div class="prompt-label">Language</div>
+                <div class="prompt-value">TypeScript</div>
+                <div class="prompt-value" style="color:#71717a;">JavaScript</div>
+            </div>
+            <div>
+                <div class="prompt-label">Frontend</div>
+                <div class="prompt-value">React</div>
+                <div class="prompt-value" style="color:#71717a;">Vue</div>
+                <div class="prompt-value" style="color:#71717a;">HTML</div>
+            </div>
+            <div>
+                <div class="prompt-label">Backend</div>
+                <div class="prompt-value">Express</div>
+                <div class="prompt-value" style="color:#71717a;">None</div>
+            </div>
+            <div>
+                <div class="prompt-label">Database</div>
+                <div class="prompt-value">PostgreSQL</div>
+                <div class="prompt-value" style="color:#71717a;">MySQL</div>
+                <div class="prompt-value" style="color:#71717a;">SQLite</div>
+                <div class="prompt-value" style="color:#71717a;">None</div>
+            </div>
+            <div>
+                <div class="prompt-label">ORM</div>
+                <div class="prompt-value">Prisma</div>
+                <div class="prompt-value" style="color:#71717a;">None</div>
+            </div>
+            <div>
+                <div class="prompt-label">Styling</div>
+                <div class="prompt-value">Tailwind CSS</div>
+                <div class="prompt-value" style="color:#71717a;">CSS</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-container">
+        <div class="section-header">
+            <h2 class="section-title">Quick Start</h2>
+            <p class="section-subtitle">Get up and running in three commands.</p>
+        </div>
+        <div class="stack">
+            <div class="example-card">
+                <h4>1. Install Forge CLI</h4>
+                <div class="code-block">
+                    <span class="code-purple">npm</span> <span class="code-white">install -g forgex-kit</span>
+                </div>
+            </div>
+            <div class="example-card">
+                <h4>2. Create a project</h4>
+                <div class="code-block">
+                    <span class="code-purple">forge</span> <span class="code-white">create my-app</span><br/>
+                    <span class="code-gray"># Follow the interactive prompts</span>
+                </div>
+            </div>
+            <div class="example-card">
+                <h4>3. Start building</h4>
+                <div class="code-block">
+                    <span class="code-purple">cd</span> <span class="code-white">my-app</span><br/>
+                    <span class="code-purple">npm</span> <span class="code-white">run dev</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
 <footer class="footer">
     <div class="footer-container">
         <div class="footer-left">
             <div class="footer-logo">F</div>
-            <span class="footer-text">Forge CLI v1.0.4</span>
+            <span class="footer-text">Forge CLI v1.0.6</span>
         </div>
         <div class="footer-links">
             <a href="https://github.com/chauketlou8-tech/forge">GitHub</a>

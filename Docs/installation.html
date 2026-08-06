@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Installation - Forge CLI v1.0.4</title>
-    <meta name="description" content="Install Forge CLI and start building applications in seconds." />
+    <title>Installation - Forge CLI v1.0.6</title>
+    <meta name="description" content="Install Forge CLI and start building applications in seconds. npm, yarn, and npx installation methods." />
     <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -13,7 +13,7 @@
         <div class="nav-left">
             <div class="logo">F</div>
             <span class="logo-text">Forge</span>
-            <span class="badge">v1.0.4</span>
+            <span class="badge">v1.0.6</span>
         </div>
         <div class="nav-links">
             <a href="index.html">Home</a>
@@ -38,9 +38,10 @@
             <h2 class="section-title">Installation</h2>
             <p class="section-subtitle">Get Forge CLI up and running in under a minute.</p>
         </div>
-        <div class="grid-2">
+
+        <div class="grid-2" style="margin-bottom: 40px;">
             <div>
-                <h3 style="color:#fff;font-size:18px;margin-bottom:16px;">Install via npm</h3>
+                <h3 style="color:#fff;font-size:20px;margin-bottom:16px;">Global Install via npm</h3>
                 <div class="terminal">
                     <div class="terminal-header">
                         <span class="terminal-dot red"></span>
@@ -54,7 +55,10 @@
                         </div>
                     </div>
                 </div>
-                <h3 style="color:#fff;font-size:18px;margin:24px 0 16px;">Install via yarn</h3>
+                <p style="color:#71717a;font-size:14px;margin-top:12px;">Installs Forge globally so you can run <code style="color:#a855f7;">forge</code> from anywhere in your terminal.</p>
+            </div>
+            <div>
+                <h3 style="color:#fff;font-size:20px;margin-bottom:16px;">Global Install via yarn</h3>
                 <div class="terminal">
                     <div class="terminal-header">
                         <span class="terminal-dot red"></span>
@@ -68,47 +72,107 @@
                         </div>
                     </div>
                 </div>
-                <h3 style="color:#fff;font-size:18px;margin:24px 0 16px;">Run directly with npx</h3>
-                <div class="terminal">
-                    <div class="terminal-header">
-                        <span class="terminal-dot red"></span>
-                        <span class="terminal-dot yellow"></span>
-                        <span class="terminal-dot green"></span>
+                <p style="color:#71717a;font-size:14px;margin-top:12px;">Prefer yarn? Install globally with a single command.</p>
+            </div>
+        </div>
+
+        <div style="margin-bottom: 40px;">
+            <h3 style="color:#fff;font-size:20px;margin-bottom:16px;">Run Directly with npx</h3>
+            <div class="terminal">
+                <div class="terminal-header">
+                    <span class="terminal-dot red"></span>
+                    <span class="terminal-dot yellow"></span>
+                    <span class="terminal-dot green"></span>
+                </div>
+                <div class="terminal-body">
+                    <div class="terminal-line">
+                        <span class="terminal-prompt">$</span>
+                        <span class="terminal-command">npx create-forge-app my-project</span>
                     </div>
-                    <div class="terminal-body">
-                        <div class="terminal-line">
-                            <span class="terminal-prompt">$</span>
-                            <span class="terminal-command">npx create-forge-app my-project</span>
-                        </div>
-                    </div>
+                </div>
+            </div>
+            <p style="color:#71717a;font-size:14px;margin-top:12px;">No installation required. npx downloads and runs Forge automatically for one-time use.</p>
+        </div>
+
+        <div class="grid-2">
+            <div>
+                <div class="requirements">
+                    <h4>System Requirements</h4>
+                    <ul>
+                        <li><strong style="color:#e4e4e7;">Node.js</strong> — 16.x or higher</li>
+                        <li><strong style="color:#e4e4e7;">npm</strong> — 7.x or higher</li>
+                        <li><strong style="color:#e4e4e7;">yarn</strong> — 1.22+ (optional)</li>
+                    </ul>
                 </div>
             </div>
             <div>
                 <div class="requirements">
-                    <h4>Requirements</h4>
-                    <ul>
-                        <li>Node.js 16.x or higher</li>
-                        <li>npm 7.x or higher</li>
-                        <li>yarn 1.22+ (optional)</li>
-                    </ul>
-                </div>
-                <h3 style="color:#fff;font-size:18px;margin:24px 0 16px;">Verify Installation</h3>
-                <div class="terminal">
-                    <div class="terminal-header">
-                        <span class="terminal-dot red"></span>
-                        <span class="terminal-dot yellow"></span>
-                        <span class="terminal-dot green"></span>
-                    </div>
-                    <div class="terminal-body">
-                        <div class="terminal-line">
-                            <span class="terminal-prompt">$</span>
-                            <span class="terminal-command">forge --version</span>
+                    <h4>Check Your Versions</h4>
+                    <div class="terminal" style="margin-top:12px;">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
                         </div>
-                        <div class="terminal-line">
-                            <span class="terminal-output">1.0.4</span>
+                        <div class="terminal-body">
+                            <div class="terminal-line">
+                                <span class="terminal-prompt">$</span>
+                                <span class="terminal-command">node --version</span>
+                            </div>
+                            <div class="terminal-line">
+                                <span class="terminal-output">v20.11.0</span>
+                            </div>
+                            <div class="terminal-line" style="margin-top:8px;">
+                                <span class="terminal-prompt">$</span>
+                                <span class="terminal-command">npm --version</span>
+                            </div>
+                            <div class="terminal-line">
+                                <span class="terminal-output">10.2.4</span>
+                            </div>
                         </div>
                     </div>
                 </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 40px;">
+            <h3 style="color:#fff;font-size:20px;margin-bottom:16px;">Verify Installation</h3>
+            <div class="terminal">
+                <div class="terminal-header">
+                    <span class="terminal-dot red"></span>
+                    <span class="terminal-dot yellow"></span>
+                    <span class="terminal-dot green"></span>
+                </div>
+                <div class="terminal-body">
+                    <div class="terminal-line">
+                        <span class="terminal-prompt">$</span>
+                        <span class="terminal-command">forge --version</span>
+                    </div>
+                    <div class="terminal-line">
+                        <span class="terminal-output">1.0.6</span>
+                    </div>
+                </div>
+            </div>
+            <p style="color:#71717a;font-size:14px;margin-top:12px;">If you see the version number, Forge is installed correctly and ready to use.</p>
+        </div>
+
+        <div style="margin-top: 40px;">
+            <h3 style="color:#fff;font-size:20px;margin-bottom:16px;">Next Steps</h3>
+            <div class="grid-2">
+                <a href="usage.html" style="text-decoration:none;">
+                    <div class="feature-card">
+                        <div class="feature-icon">📖</div>
+                        <h3 class="feature-title">Usage Guide</h3>
+                        <p class="feature-description">Learn how to create your first project with Forge CLI.</p>
+                    </div>
+                </a>
+                <a href="examples.html" style="text-decoration:none;">
+                    <div class="feature-card">
+                        <div class="feature-icon">💡</div>
+                        <h3 class="feature-title">Examples</h3>
+                        <p class="feature-description">See common project configurations and setups.</p>
+                    </div>
+                </a>
             </div>
         </div>
     </div>
@@ -118,7 +182,7 @@
     <div class="footer-container">
         <div class="footer-left">
             <div class="footer-logo">F</div>
-            <span class="footer-text">Forge CLI v1.0.4</span>
+            <span class="footer-text">Forge CLI v1.0.6</span>
         </div>
         <div class="footer-links">
             <a href="https://github.com/chauketlou8-tech/forge">GitHub</a>

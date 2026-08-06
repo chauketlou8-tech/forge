@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Examples - Forge CLI v1.0.4</title>
-    <meta name="description" content="See examples of projects you can create with Forge CLI." />
+    <title>Examples - Forge CLI v1.0.6</title>
+    <meta name="description" content="See real examples of projects you can create with Forge CLI. React, Vue, Express, TypeScript, Tailwind combinations." />
     <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -13,7 +13,7 @@
         <div class="nav-left">
             <div class="logo">F</div>
             <span class="logo-text">Forge</span>
-            <span class="badge">v1.0.4</span>
+            <span class="badge">v1.0.6</span>
         </div>
         <div class="nav-links">
             <a href="index.html">Home</a>
@@ -36,36 +36,62 @@
     <div class="section-container">
         <div class="section-header">
             <h2 class="section-title">Examples</h2>
-            <p class="section-subtitle">Common project setups you can create with Forge.</p>
+            <p class="section-subtitle">Common project configurations you can create with Forge.</p>
         </div>
+
         <div class="stack">
             <div class="example-card">
-                <h4>React + TypeScript + Tailwind</h4>
+                <h4>React + TypeScript + Tailwind (Frontend Only)</h4>
                 <div class="code-block">
-                    <span class="code-purple">npx</span> <span class="code-white">create-forge-app my-app</span><br/>
-                    <span class="code-gray"># Select: TypeScript, React, Tailwind CSS</span>
+                    <span class="code-purple">forge</span> <span class="code-white">create my-app</span><br/>
+                    <span class="code-gray"># Select: TypeScript → React → None (backend) → Tailwind CSS</span>
                 </div>
+                <p style="color:#71717a;font-size:14px;margin-top:12px;">Perfect for single-page applications and static sites. Includes Vite, React Router, and Tailwind configuration.</p>
             </div>
+
             <div class="example-card">
-                <h4>Vue + JavaScript + CSS</h4>
+                <h4>Vue + JavaScript + CSS (Frontend Only)</h4>
                 <div class="code-block">
-                    <span class="code-purple">npx</span> <span class="code-white">create-forge-app my-app</span><br/>
-                    <span class="code-gray"># Select: JavaScript, Vue, CSS</span>
+                    <span class="code-purple">forge</span> <span class="code-white">create my-app</span><br/>
+                    <span class="code-gray"># Select: JavaScript → Vue → None (backend) → CSS</span>
                 </div>
+                <p style="color:#71717a;font-size:14px;margin-top:12px;">Clean Vue 3 setup with Composition API, Vite, and plain CSS for styling.</p>
             </div>
+
             <div class="example-card">
-                <h4>Fullstack: Express + React + TypeScript + Tailwind</h4>
+                <h4>Fullstack: React + TypeScript + Express + PostgreSQL + Tailwind</h4>
                 <div class="code-block">
-                    <span class="code-purple">npx</span> <span class="code-white">create-forge-app my-app</span><br/>
-                    <span class="code-gray"># Select: TypeScript, React, Express, Tailwind CSS</span>
+                    <span class="code-purple">forge</span> <span class="code-white">create my-app</span><br/>
+                    <span class="code-gray"># Select: TypeScript → React → Express → PostgreSQL → Prisma → Tailwind CSS</span>
                 </div>
+                <p style="color:#71717a;font-size:14px;margin-top:12px;">Complete fullstack application with REST API, database integration, and Prisma ORM.</p>
             </div>
+
             <div class="example-card">
-                <h4>HTML + CSS (Vanilla)</h4>
+                <h4>Fullstack: Vue + TypeScript + Express + SQLite + Tailwind</h4>
                 <div class="code-block">
-                    <span class="code-purple">npx</span> <span class="code-white">create-forge-app my-app</span><br/>
-                    <span class="code-gray"># Select: JavaScript, HTML, CSS</span>
+                    <span class="code-purple">forge</span> <span class="code-white">create my-app</span><br/>
+                    <span class="code-gray"># Select: TypeScript → Vue → Express → SQLite → Prisma → Tailwind CSS</span>
                 </div>
+                <p style="color:#71717a;font-size:14px;margin-top:12px;">Lightweight fullstack setup with SQLite for local development, easy to switch to PostgreSQL later.</p>
+            </div>
+
+            <div class="example-card">
+                <h4>HTML + JavaScript + Express + MySQL + CSS</h4>
+                <div class="code-block">
+                    <span class="code-purple">forge</span> <span class="code-white">create my-api</span><br/>
+                    <span class="code-gray"># Select: JavaScript → HTML → Express → MySQL → Prisma → CSS</span>
+                </div>
+                <p style="color:#71717a;font-size:14px;margin-top:12px;">Backend-focused project with a simple HTML frontend and MySQL database.</p>
+            </div>
+
+            <div class="example-card">
+                <h4>React + JavaScript + CSS (Minimal Setup)</h4>
+                <div class="code-block">
+                    <span class="code-purple">forge</span> <span class="code-white">create my-app</span><br/>
+                    <span class="code-gray"># Select: JavaScript → React → None (backend) → CSS</span>
+                </div>
+                <p style="color:#71717a;font-size:14px;margin-top:12px;">Quick and simple React setup without TypeScript or backend. Great for prototyping.</p>
             </div>
         </div>
     </div>
@@ -75,7 +101,7 @@
     <div class="footer-container">
         <div class="footer-left">
             <div class="footer-logo">F</div>
-            <span class="footer-text">Forge CLI v1.0.4</span>
+            <span class="footer-text">Forge CLI v1.0.6</span>
         </div>
         <div class="footer-links">
             <a href="https://github.com/chauketlou8-tech/forge">GitHub</a>
