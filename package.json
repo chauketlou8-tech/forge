@@ -3,10 +3,11 @@
   "version": "1.0.4",
   "type": "module",
   "scripts": {
-    "dev": "npx tsx lib/cli.js create my-app",
+    "dev": "npx tsx lib/cli.js --version",
     "build": "tsc",
     "start": "tsx bin/forge.js",
-    "test": "jest"
+    "test": "jest",
+    "version": "tsx lib/version.js"
   },
   "bin": {
     "forge": "bin/forge.js"
