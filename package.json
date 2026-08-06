@@ -1,6 +1,6 @@
 {
   "name": "forgex-kit",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "type": "module",
   "scripts": {
     "dev": "npx tsx lib/cli.js help",
