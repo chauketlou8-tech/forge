@@ -32,7 +32,8 @@
     "bin",
     "lib",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "FORGE_version"
   ],
   "keywords": [
     "create"
